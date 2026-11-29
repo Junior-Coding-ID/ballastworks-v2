@@ -1,8 +1,8 @@
 # BALLASTWORKS v2 — Coastal Counterweight & Contraption Sandbox
 
-[![Competition](https://img.shields.io/badge/make.fun-Best%20Physics%20Sandbox%20Game-blue)](https://make.fun)
-[![Rank](https://img.shields.io/badge/v1%20rank-%23485%20of%204%2C435-orange)](https://make.fun)
-[![Reward](https://img.shields.io/badge/reward-%24100%20%C2%B7%20top%2050%20paid-green)](https://make.fun)
+[![make.fun · best-physics-sandbox-game-20261129-0300](https://make.fun/badge/best-physics-sandbox-game-20261129-0300.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+[![rank](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/Junior-Coding-ID/ballastworks-v2/rank.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+[![reward](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/Junior-Coding-ID/ballastworks-v2/reward.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
 
 A 19th-century coastal shipyard physics sandbox: build contraptions from
 cedar, iron, rope and 2.5-tonne ballast, then test them against gravity, tide
