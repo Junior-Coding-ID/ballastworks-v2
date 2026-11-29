@@ -1,0 +1,15 @@
+/* BALLASTWORKS v2 — the canvas is the whole game: 1280x720 fixed world, HUD 40 px
+   on top and toolbar 64 px at the bottom drawn inside the canvas itself, so the
+   screenshot is exactly what the player sees. */
+html, body { margin: 0; height: 100%; overflow: hidden; background: #1e242b; }
+body { display: flex; align-items: center; justify-content: center; }
+#viewport {
+  display: block;
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: min(100vh, calc(100vw * 9 / 16));
+  aspect-ratio: 16 / 9;
+  max-width: 100%;
+  touch-action: none;
+  cursor: crosshair;
+}
+#status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
